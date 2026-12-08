@@ -1,0 +1,44 @@
+MESSAGE 1
+- Tool used: chatgpt
+- Original prompt: write me an email for my boss
+- Result: The AI asked me about the purpose of the email and whether there were any important details to include. It then provided example, such as requesting leave , giving work update, or sending an apology
+- Improved prompt: my name is abood I am a project manager at Lumio, a company that manufactures lamps and light fittings. Our company is moving to Magrathea in five weeks, and we are planning to launch the AUBE range of lamps for Bazar Betelgeuse in six weeks. Write an email to my manager, Marek, asking him to coordinate with Thomas, who is responsible for production, to see if we can increase production and complete the client's order before the company moves, without compromising product quality, provide the response in email format in a code block
+- Result:
+To: Marek
+Subject: Increasing Production for the AUBE Range
+
+Dear Marek,
+
+As you know, Lumio is moving to Magrathea in five weeks, and we are planning to launch the AUBE range of lamps for Bazar Betelgeuse in six weeks.
+
+Could you please coordinate with Thomas, who is responsible for production, to see if we can increase production and complete the client's order before the company moves?
+
+It is important that we meet the deadline without compromising the quality of our products.
+
+Please discuss the available options with Thomas and let me know whether this would be possible.
+
+Thank you for your help.
+
+Best regards,
+Abood
+Project Manager
+Lumio
+- What made the difference: The first prompt lacked important information and details, so the AI could not clearly understand the purpose of the email. In contrast, the second prompt provided enough context, a clear goal, and specific instructions, which helped the AI generate a more accurate and relevant email.
+
+MESSAGE 2
+- Tool used: chatgpt
+- Original prompt: dinner idea
+- Result: The AI chose Creamy garlic chicken pasta for me, and provided the ingredients and preparation method.
+- Improved prompt: I have a family of four, including two children, and I am looking for a dinner idea that includes a source of protein and vegetables, and takes no more than half an hour to prepare. Please provide the answer in one paragraph containing a list of ingredients, followed by a paragraph detailing the preparation method, enclosed within a code block.
+- Result: A great dinner idea for a family of four is a quick chicken and vegetable stir-fry served with rice. Ingredients: 500 g boneless chicken breast, cut into bite-sized pieces; 1 red bell pepper, sliced; 1 broccoli head, cut into small florets; 1 carrot, thinly sliced; 1 small zucchini, sliced; 2 tablespoons olive oil; 2 tablespoons soy sauce; 1 teaspoon garlic powder; salt and pepper to taste; and 2 cups cooked rice for serving.
+Preparation: Heat the olive oil in a large pan over medium-high heat. Add the chicken, season with garlic powder, salt, and pepper, and cook for 8–10 minutes until golden and cooked through. Add the broccoli, carrot, bell pepper, and zucchini, then stir-fry for 5–7 minutes until the vegetables are tender but still slightly crisp. Stir in the soy sauce and cook for another minute. Serve the chicken and vegetables over warm rice. The entire meal takes about 25–30 minutes to prepare and provides a balanced combination of protein and vegetables that children can enjoy.
+- What made the difference: In the first prompt, the dinner suggestions were random because there were no specific details. However, in the second prompt, I specified the food preferences, the number of people, and the available time, which helped the AI provide more suitable and practical suggestions.
+
+MESSAGE 3
+- Tool used: chatgpt
+- Original prompt: explain pensions
+- Result: The AI explained to me what a pension is in general, the difference between it and a salary, and provided an example.
+- Improved prompt: I am a project manager, and a new employee recently asked me about the pension scheme and why a portion of his salary is deducted for it each month. I would like a short paragraph that explains what a pension is and why it is important for the future.
+- Result: A pension is a retirement savings scheme that helps provide you with a regular income when you stop working. Each month, a portion of your salary is deducted and contributed toward your pension, often alongside contributions from your employer. These contributions build up over time to help support you financially in retirement. By contributing throughout your working life, you can prepare for the future, maintain financial security, and enjoy greater peace of mind when you retire.
+- What made the difference: The first prompt was too general, so the AI provided a general explanation of pensions. However, in the second prompt, I specified my role, the employee’s situation, the purpose of the explanation, and the desired length. This helped the AI provide a clearer, more focused, and relevant answer.
+

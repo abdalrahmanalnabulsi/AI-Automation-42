@@ -1,0 +1,109 @@
+FOOD SPOTTED IN THE FRIDGE
+1. Dairy Products and Eggs
+- Skyr yogurt
+- Plain yogurt
+- St Moret cream cheese
+- Yogurt cups
+- Milk
+- Almond milk
+- Eggs
+- Mayonnaise
+- Butter or dairy spread
+
+2. Meat and Cheese
+- Sliced deli meat
+- Ham or luncheon meat
+- Sliced cheese
+- Cheese blocks
+- Packaged cheese
+- Packaged cold cuts
+
+3. Fruits
+- Strawberries
+- Red grapes
+- Pineapple chunks
+- Apples
+- Oranges
+- Lemons
+
+4. Vegetables and Salad Ingredients
+- Carrots
+- Red bell pepper
+- Green bell pepper
+- Lettuce
+- Mixed salad greens
+- Shredded carrots
+- Cherry tomatoes
+- Tomatoes
+- Cucumbers
+
+5. Prepared Foods and Salads
+- Prepared mixed salad
+- Chopped vegetable salad
+- Mixed fruit container
+- Prepared vegetable containers
+
+6. Sauces, Condiments and Preserves
+- Heinz tomato ketchup
+- Mustard
+- Mayonnaise
+- Pickles
+- Jam or preserves
+- Bottled sauces
+- Salad dressings
+
+7. Beverages
+- Orange juice (carton)
+- Orange juice (bottle)
+- Coca-Cola
+- Evian still water
+- San Pellegrino sparkling water
+- Milk
+- Almond milk
+
+8. Other Visible Items
+- Jars of preserved foods
+- Bottled dressings
+- Dairy-based spreads
+- Packaged food containers
+DINNERS FOR THE NEXT 5 DAYS
+
+| Day  | Dish                                      | People | Fridge items used                              | Preparation time |
+|------|-------------------------------------------|--------|------------------------------------------------|------------------|
+| Day 1 | Creamy chicken and vegetable pasta        | 4      | Cheese, milk, carrots, tomatoes, lettuce       | 25 minutes       |
+| Day 2 | Vegetable and cheese omelets with salad   | 4      | Eggs, cheese, bell peppers, tomatoes, lettuce  | 20 minutes       |
+| Day 3 | Nut-free chicken and vegetable rice       | 5      | Carrots, bell peppers, tomatoes, plain yogurt  | 30 minutes       |
+| Day 4 | Chicken and cheese wraps with salad       | 4      | Cheese, lettuce, carrots, tomatoes, yogurt     | 25 minutes       |
+| Day 5 | Chicken, tomato and vegetable pasta       | 4      | Tomatoes, carrots, cheese, lettuce             | 30 minutes       |
+
+SHOPPING LIST
+Aisle: Meat and Poultry
+| Item                         | Estimated price (€) |
+|------------------------------|----------------------|
+| Chicken breast, 1.5 kg       | 7.50                 |
+
+Aisle: Pasta and Rice
+| Item                         | Estimated price (€) |
+|------------------------------|----------------------|
+| Pasta, 1 kg                  | 2.50                 |
+| Rice, 500 g                  | 1.00                 |
+
+Aisle: Bakery
+| Item                         | Estimated price (€) |
+|------------------------------|----------------------|
+| Tortillas, 1 pack            | 4.25                 |
+
+Aisle: Fresh Produce
+| Item                         | Estimated price (€) |
+|------------------------------|----------------------|
+| Onions, 2                    | 0.50                 |
+| Garlic, 1 bulb               | 0.75                 |
+
+Aisle: Oils and Seasonings
+| Item                         | Estimated price (€) |
+|------------------------------|----------------------|
+| Olive oil, 700 ml            | 4.70                 |
+| Mild dried herbs             | 1.00                 |
+
+TOTAL: 22.20 €
+
